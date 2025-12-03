@@ -1,0 +1,109 @@
+###################Biat histoorical data 
+
+##data understanding 
+ce tableau represente l'évolution journalier de laction biat 
+
+##price : prix de cloture de l'action ce jour la 
+##open : prix a louverture du marché
+##hight : prix le plus elevé atteint dans la journée 
+##low : prix le plus baas atteint dans la journée 
+##vol: volume d'echange (en milliers d'action ou de titre )
+##change %% ::variation en pourcentage du prix du cloture % au jourt précédent 
+
+
+
+
+##################2008
+
+### valeurs : des entreprises inscrits  a la bourse de  tunis 
+#chaque nom represente une sociétéé coté , cadd les actions sont echangeable en bourse
+### C’est le montant brut en dinars tunisiens (TND) versé pour chaque action détenue par un actionnaire.
+
+Exemple : Si BIAT distribue 1,000 TND par action, et que tu détiens 100 actions, tu reçois :
+
+100 × 1,000 = 100 TND de dividendes bruts. 
+
+###3. Date de distribution
+C’est la date à laquelle la société verse officiellement le dividende aux actionnaires.
+
+En pratique :
+
+Tu dois posséder l’action avant une date limite (appelée date de détachement) pour avoir droit au dividende.
+
+Le virement est effectué à partir de la date de distribution.
+
+Exemple :
+La BIAT a distribué un dividende de 1,000 TND le 12 juin 2008.
+
+Si tu avais des actions avant cette date, tu l’as reçu.
+
+###Nominal
+📌 3. Nominal
+C’est la valeur d’émission d’une action (pas la valeur de marché).
+
+Sert à comparer les dividendes entre sociétés aux tailles d’actions différentes.
+
+Exemple : Un dividende de 1 TND sur une action de nominal 1 TND = 100% de nominal, mais si nominal = 10 TND, ce serait 10%.
+
+
+########## en 2008 (societe qui nont pas didtribué les dividentes )
+ALKIMIA  - Société Chimique,Attijari bank  - Banque Attijari de Tunisie,PBHT  - Palm Beach Hôtels Tunisia,
+PGH - Poulina Group Holding,SMG - Société Magasin Général S.A.,SOMOCER - Société Moderne de Céramique,
+SOPAT- Société de Production Agricole Teboulba,
+SOTETEL - Société Tunisienne d'Entreprises de Télécommunications,SOTRAPIL - Société de Transport des Hydrocarbures par Pipelines,SOTUVER  - Société Tunisienne de Verreries,STAR  - Société Tunisienne d’Assurances et de Réassurances,STIP  - Société Tunisienne des Industries de Pneumatiques,TJL  - Attijari Leasing,TL  - Tunisie Lait - S.A.,UIB - Union Internationale de Banques
+
+######data understanding histo cotation 2008
+
+SEANCE :date de la seance boursier 
+GROUPE: Groupe de cotation → regroupe les titres selon leur type ou leur fréquence de cotation. Groupe 11 correspond généralement aux valeurs cotées en continu
+CODE:Code de l’action / valeur. Il s'agit d'un identifiant unique attribué à chaque société cotée (utile pour les systèmes informatiques)
+VALEUR:	 Nom de la société cotée (l’action elle-même)
+OUVERTURE:Prix de l’action à l’ouverture du marché (en dinars tunisiens)
+CLOTURE: Prix de l’action à la fermeture du marché
+PLUS_BAS: Prix le plus bas atteint pendant la séance
+PLUS_HAUT: Prix le plus haut atteint pendant la séance
+QUANTITE_NEGOCIEE : Nombre total d’actions échangées pendant la journée
+NB_TRANSACTION :Nombre d’opérations de transaction effectuées sur le titre
+CAPITAUX :Valeur totale en dinars des échanges (prix × quantité négociée)
+IND_RES	: Colonne vide ici, probablement réservée à un indice de résultat (non fourni)
+
+
+##difference entre quantite negocié t nombre de transaction 
+🔎 Contexte :
+Tu regardes un tableau boursier. Tu vois par exemple :
+
+Quantité Négociée : 1 500
+
+Nombre de Transactions : 3
+
+Tu te demandes :
+👉 "Comment peut-on faire 3 transactions avec seulement 1 500 actions ?"
+
+✅ Explication claire :
+Imaginons une société cotée en Bourse (appelons-la Société X).
+Pendant la journée, des gens achètent ses actions.
+
+Voici ce qui se passe ce jour-là :
+
+Opération	Nombre d’actions échangées	Cela compte comme...
+Ordre n°1	500 actions achetées	1 transaction
+Ordre n°2	500 actions achetées	1 transaction
+Ordre n°3	500 actions achetées	1 transaction
+
+✏️ Résultat :
+Quantité Négociée = 500 + 500 + 500 = 1 500 actions
+
+Nombre de Transactions = 3 ordres = 3 transactions
+
+💡 Ce qu’il faut comprendre :
+Chaque ordre exécuté en Bourse est une transaction, peu importe le nombre d’actions.
+
+Donc :
+
+1 transaction peut contenir 10 actions... ou 10 000 actions.
+
+La quantité totale = la somme de toutes les actions échangées.
+
+Le nombre de transactions = le nombre d’opérations distinctes.
+
+

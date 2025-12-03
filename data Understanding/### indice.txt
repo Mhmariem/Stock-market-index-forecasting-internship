@@ -1,0 +1,13 @@
+### indice 
+
+| Colonne            | Signification                                                 |
+| ------------------ | ------------------------------------------------------------- |
+| `SEANCE`           | Date de la séance boursière                                   |
+| `CODE_INDICE`      | Code unique de l’indice                                       |
+| `LIB_INDICE`       | Libellé (nom) de l’indice                                     |
+| `INDICE_JOUR`      | Valeur de l’indice à la clôture de la séance (fin de journée) |
+| `INDICE_VEILLE`    | Valeur de l’indice à la clôture de la séance précédente       |
+| `VARIATION_VEILLE` | Variation (en %) entre la veille et aujourd’hui               |
+| `INDICE_PLUS_HAUT` | Valeur la plus haute atteinte par l’indice pendant la séance  |
+| `INDICE_PLUS_BAS`  | Valeur la plus basse atteinte pendant la séance               |
+| `INDICE_OUV`       | Valeur de l’indice à l’ouverture de la séance                 |
